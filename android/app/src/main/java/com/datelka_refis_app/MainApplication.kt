@@ -1,4 +1,4 @@
-package com.datelka_refis_app
+package com.datelka.app.refis
 
 import android.app.Application
 import com.facebook.react.PackageList

@@ -1,0 +1,111 @@
+{
+  "january": "January",
+  "february": "February",
+  "march": "March",
+  "april": "April",
+  "may": "May",
+  "june": "June",
+  "july": "July",
+  "august": "August",
+  "september": "September",
+  "october": "October",
+  "november": "November",
+  "december": "December",
+  "sunday": "Sunday",
+  "monday": "Monday",
+  "tuesday": "Tuesday",
+  "wednesday": "Wednesday",
+  "thursday": "Thursday",
+  "friday": "Friday",
+  "saturday": "Saturday",
+  "general": {
+    "appTitle": "REFIS",
+    "cancel": "Cancel",
+    "english": "English",
+    "french": "French",
+    "spanish": "Spanish",
+    "portuguese": "Portuguese",
+    "noInternet": "There is no internet service available. Check your connection",
+    "ok": "Ok"
+  },
+  "networkErrors": {
+    "badRequest": "Network error : incorrect request",
+    "internalError": "Network error : internal server error",
+    "timeout": "Network error : request timeout",
+    "unauthorized": "Network error : unauthorised user",
+    "netUnavailable": "No network available",
+    "netUnavailableMessage": "Please check you internet connection and try again!"
+  },
+  "companyLogin": {
+    "copyright": "Copyright Datelka, Lda. All rights reserved.",
+    "fieldLabel": "Enter the company server",
+    "fieldNameLabel": "Enter the company name",
+    "invalidCompanyServer": "Invalid company server",
+    "invalidCompanyName": "Invalid company name",
+    "invalidCompanyDetails": "Invalid company data entered. Check back!", 
+    "register": "Register",
+    "agreeToTnC": "By registering, 'You agree to our",
+    "privacyPolicy": "Privacy Policy'"
+  },
+  "employeeLogin": {
+    "password": "Password",
+    "companyNumber": "Employee number",
+    "invalidCompanyNumber": "Invalid employee number",
+    "invalidPassword": "Invalid password",
+    "login": "Login",
+    "invalidCreds": "The employee's credentials are incorrect. Enter the correct employee credentials"
+  },
+  "loginCode": {
+    "enterCode": "Enter the code",
+    "submit": "To submit",
+    "invalidCode": "Invalid code"
+  },
+  "dashboard": {
+    "noReservation": "No reservation found",
+    "invalidUserTitle": "Invalid User",
+    "invalidUserMessage": "You have been logged out, as your credentials used in another device. Please login again"
+  },
+  "report": {
+    "date": "Date",
+    "noDataFound": "No data found!",
+    "bookingDelete": "Do you confirm the cancellation\nof the selected\nbooking?",
+    "bookingRestore": "Do you confirm the reset\nof the selected\nappointment?",                                                
+    "yes":"Yes",
+    "no": "No",
+    "deleteSuccess": "Meal booking canceled",
+    "restoreSuccess": "Appointment successfully reset",
+    "consumption": "Consumption",
+    "reservation": "Bookings",
+    "deletePast":"You are not allowed to delete or restore past date reservation."
+  },
+  "logoutModal": {
+    "title": "Confirm logout",
+    "desc": "Select an option to exit",
+    "compTitle": "Leave the company",
+    "empTitle": "Leave employee"
+  },
+  "langaugeModal": {
+    "title": "Choose Language",
+    "desc": "Please select preferred language"
+  },
+  "newReservation": {
+    "newMarking": "New Booking",
+    "noDataAvailable": "No data available for selected dropdown",
+    "noDaysAvailable": "No days available for reservation, select meals to get available days.",
+    "canteen": "Canteen",
+    "meal": "Meal",
+    "reserDay": "Day of the week",
+    "dish": "Dish",
+    "submit": "To submit",
+    "markSuccess": "Successfully booking",
+    "markError": "An error occurred on registering your meal booking",
+    "markErrorSubtitle": "Please try again later",
+    "closedDay": "The cantina is closed\non this day, or during the\nselected meal period",
+    "selectAllFields": "Please select all fields to commit reservation.",
+    "timeLimit": "Reservations are no longer allowed after the reservation limit time",
+    "ReservationTimePeriod": "Reservation time period is over for selected meal.",
+    "MenuList": "Menu List",
+    "MenuDish":"This dish is not available for the selected date.",
+    "notAvailable": "Not Available"
+  }
+}

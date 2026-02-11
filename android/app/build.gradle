@@ -77,13 +77,13 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.datelka_refis_app"
+    namespace "com.datelka.app.refis"
     defaultConfig {
-        applicationId "com.datelka_refis_app"
+        applicationId "com.datelka.app.refis"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
-        versionName "1.0"
+        versionCode 3
+        versionName "1.0.3"
     }
     signingConfigs {
         debug {
@@ -91,6 +91,12 @@ android {
             storePassword 'android'
             keyAlias 'androiddebugkey'
             keyPassword 'android'
+        }
+        release {
+            storeFile file('datelka.keystore')
+            storePassword '123456'
+            keyAlias 'key0'
+            keyPassword '123456'
         }
     }
     buildTypes {

@@ -1,0 +1,110 @@
+{"january": "janvier",
+"february": "février",
+"march": "mars",
+"april": "avril",
+"may": "mai",
+"june": "juin",
+"july": "juillet",
+"august": "août",
+"september": "septembre",
+"october": "octobre",
+"november": "novembre",
+"december": "décembre",
+"sunday": "dimanche",
+"monday": "lundi",
+"tuesday": "mardi",
+"wednesday": "mercredi",
+"thursday": "jeudi",
+"friday": "vendredi",
+"saturday": "samedi",
+  "general": {
+    "appTitle": "DTK Access",
+    "cancel": "Annuler",
+    "english": "Anglais",
+    "french": "Français",
+    "spanish": "Espagnol",
+    "portuguese": "Portugais",
+    "noInternet": "Pas d'internet disponible. Vérifiez votre connexion",
+    "ok": "Ok"
+  },
+  "networkErrors": {
+    "badRequest": "Erreur de réseau : demande incorrecte",
+    "internalError": "Erreur de réseau : erreur interne du serveur",
+    "timeout": "Erreur de réseau : délai d'attente de la demande",
+    "unauthorized": "Erreur de réseau : non autorisé",
+    "netUnavailable": "Pas de réseau disponible",
+    "netUnavailableMessage": "Veuillez confirmer votre connexion réseau et réessayer"
+  },
+  "companyLogin": {
+    "copyright": "Copyright Datelka, Lda. Tous droits réservés.",
+    "fieldLabel": "Entrez le serveur de l'entreprise",
+    "fieldNameLabel": "Entrez le nom de la société",
+    "invalidCompanyServer": "Serveur de l'entreprise invalide",
+    "invalidCompanyName": "Nom de la société invalide",
+    "invalidCompanyDetails": "Les données saisies sur l'entreprise ne sont pas valides. Vérifiez à nouveau !",
+    "register": "registre",
+    "agreeToTnC": "En vous inscrivant, 'Vous acceptez notre",
+    "privacyPolicy": "politique de confidentialité'"
+  },
+  "employeeLogin": {
+    "password": "Mot de passe",
+    "companyNumber": "Numéro d'employé",
+    "invalidCompanyNumber": "Numéro d'employé invalide",
+    "invalidPassword": "Mot de passe incorrect",
+    "login": "se connecter",
+    "invalidCreds": "Les données d'identification de l'employé sont incorrectes. Saisissez les informations"
+  },
+  "loginCode": {
+    "enterCode": "Saisir le code",
+    "submit": "Soumettre",
+    "invalidCode": "Code invalide"
+  },
+  "dashboard": {
+    "noReservation": "Aucune réservation trouvée",
+    "invalidUserTitle": "Utilisateur invalide",
+    "invalidUserMessage": "Vous avez été déconnecté car vos informations d'identification ont été utilisées sur un autre appareil. Veuillez vous reconnecter"
+  },
+  "report": {
+    "date": "Date",
+    "noDataFound": "Aucune donnée trouvée !",
+    "bookingDelete": "Confirmez-vous l'annulation\ndes sélectionnés\nréservation?",
+    "bookingRestore": "Confirmez-vous la réinitialisation\ndes sélectionnés\nréservation?",
+    "yes":"Oui ",
+    "no": "Non",
+    "deleteSuccess": "Réservation de repas annulée",
+    "restoreSuccess": "Le rendez-vous a été réinitialisé avec succès",
+    "consumption": "Consommation",
+    "reservation": "Réservations",
+    "deletePast":"Vous n'êtes pas autorisé à supprimer ou à restaurer une réservation à une date antérieure."
+  },
+  "logoutModal": {
+    "title": "Confirmer la déconnexion",
+    "desc": "Sélectionnez une option pour vous déconnecter ",
+    "compTitle": "Quitter l'entreprise",
+    "empTitle": "Quitter l'employé"
+  },
+  "langaugeModal": {
+    "title": "Choisissez la langue",
+    "desc": "Veuillez sélectionner langue préférée"
+  },
+  "newReservation": {
+    "newMarking": "Nouvelle réservation",
+    "noDataAvailable": "Aucune donnée disponible pour la liste déroulante sélectionnée",
+    "noDaysAvailable": "Aucun jour disponible à la réservation, sélectionnez les repas pour obtenir les jours disponibles.",
+    "canteen": "Cantine",
+    "meal": "Repas",
+    "reserDay": "Jour de la semaine",
+    "dish": "Plat",
+    "submit": "Soumettre",
+    "markSuccess": "Réservation enregistrée avec succès",
+    "markError": "Une erreur s'est produite lors de l'enregistrement de la réservation",
+    "markErrorSubtitle": "Veuillez réessayer plus tard",
+    "closedDay": "La cantine est fermée\nce jour-là, ou pendant le\npériode de repas sélectionnée",
+    "selectAllFields": "Veuillez sélectionner tous les champs pour valider la réservation",
+    "timeLimit": "Les réservations ne sont plus autorisées après l'heure limite de réservation",
+    "ReservationTimePeriod": "La période de réservation est terminée pour le repas sélectionné.",
+    "MenuList":"Liste des menus",
+    "MenuDish":"Ce plat n'est pas disponible pour la date sélectionnée.",
+    "notAvailable": "Pas disponible"
+  }
+}
